@@ -1,0 +1,37 @@
+body{background:#f1f5f3}
+header,main{width:min(1160px,92%)}
+header{padding:22px 0}
+header strong{letter-spacing:-1px;font-size:24px}
+article{border:1px solid #dfe9e3;overflow-wrap:anywhere}
+.login{display:grid;grid-template-columns:1.2fr 1fr;background:white;border-radius:26px;overflow:hidden;min-height:520px;margin:4vh 0}
+.cover{position:relative;background:linear-gradient(146deg,#003f3b,#087369);color:white;padding:9%;isolation:isolate;overflow:hidden}
+.cover small{color:#b2f5df;letter-spacing:3px;font-size:12px;font-weight:600}
+.cover h1{margin:18px 0;line-height:1.04;font-size:clamp(42px,6vw,78px);letter-spacing:-3px}
+.cover svg{position:absolute;bottom:0;left:0;width:100%;z-index:-1}
+.login article{padding:12%;align-self:center;border:0}
+label{display:block;margin:8px 0}
+label input:not([type=checkbox]),label select,textarea{width:100%;display:block;margin-top:6px}
+textarea{font:inherit;min-height:120px;border-radius:10px;border:1px solid #ccdbd6;padding:12px}
+.login button,.guest button{width:100%;margin-top:16px}
+input,select{max-width:100%;min-width:0}
+select{padding:9px}
+button{margin:4px 2px}
+.bar{margin:8px auto}
+.bar h2{margin:0}
+.stats{display:grid;gap:12px;grid-template-columns:repeat(4,1fr)}
+.stats article{padding:18px}
+.metric{font-size:28px}
+.stats article:first-child{background:#07483f;color:white}
+.stats article:first-child *{color:#ccf6e0}
+#notice:not(:empty){position:sticky;top:8px;z-index:2;box-shadow:0 3px 16px #24463918}
+.danger{color:#a83625}
+.guest{max-width:580px;margin:auto}
+.guest .cover{border-radius:20px;margin-bottom:14px;padding:6%}
+.guest .cover h1{font-size:38px}
+.guest img{margin:auto;width:210px}
+a{color:#00634f;font-weight:600}
+details{padding:10px 0}
+summary{cursor:pointer}
+.row{gap:8px}
+.row input{flex:1;min-width:130px}
+@media(max-width:800px){.stats{grid-template-columns:1fr 1fr}.login{display:block;margin:0}.login article{padding:7%}.login .cover{min-height:260px}.cover svg{max-height:160px;width:auto;right:0;left:auto}.metric{font-size:21px}nav button{padding:8px 6px}.stats article{padding:12px}header span{display:none}}
