@@ -1,0 +1,24 @@
+header,main{width:min(1120px,94%)}
+.banner{background:radial-gradient(circle at 84% -10%,#95d9b938 0 24%,transparent 24.2%),linear-gradient(120deg,#073d39,#087d69);color:white;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:32px;border-radius:22px}
+.banner p,.banner small{color:#d0f4e8;margin:6px 0}
+.banner button{background:#ffdc92;color:#173932;white-space:nowrap;padding:14px 18px;border:0}
+h1{font-size:clamp(28px,4vw,46px);letter-spacing:-1.6px}
+h2{font-size:21px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}
+.stats article{margin:0;padding:16px}
+.metric{font-size:clamp(20px,2.5vw,31px)}
+.bar{gap:8px}
+.grid{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;margin:0}
+article{padding:20px;overflow-wrap:anywhere}
+button{margin:3px 0}
+button+button{margin-left:4px}
+input,select{max-width:100%}
+hr{border:none;border-top:1px solid #e4ebe7;margin:18px 0}
+.message{background:#e8f5ef;border-radius:2px 15px 15px 15px;padding:12px;margin-bottom:8px}
+.message small{display:block;font-size:12px}
+.danger{color:#a53524}
+footer{text-align:center;font-size:14px;color:#576c62;padding:22px}
+summary{cursor:pointer;font-weight:600}
+code{display:block;overflow-wrap:anywhere}
+a{color:#046852;font-weight:bold}
+@media(max-width:760px){.banner{display:block;padding:22px}.stats{grid-template-columns:1fr 1fr;gap:8px}.grid{display:block}.row{gap:6px}header small{display:none}.banner button{margin-top:10px}article{padding:16px}}
